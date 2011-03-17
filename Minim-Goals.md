@@ -12,50 +12,43 @@ gonna punt on this because is a hard problem and I don't want to rat hole. would
   * reference OO programming (processing? java?)
   * need "how to use this manual" which talks of simple cases before UGen
 
-
-
-if there is time in this release, otherwise next release
-exponential envelopes and lines
-look at Nicolas's style in Echo
-send and receive UGens
-compression
-rename wavetable generators
-reverb ugen
-test pan ugen
-eq ugen
-crossfade ugen
-add dB to Gain
-need to add composition style slide to presentation (traditional, algorithmic, live control)
-get the sample playback UGen into a final form with added functionality???
-ex - foldover
-ex - ring modulator - how to construct
-ex - freq modulator - how to construct
-ex - drum machine - check examples w/ Minim distro
-sample and hold UGen
-add back Nicolas's random impulse wave generator
-remove AudioOutput from unpatch if you can
-ex - midi contol
-does bus have problems w/ getLastValues()?
-does the timing of when summer is patched in DefaultInstrument make a difference?
-can the output parameter be removed from unpatch(output)?
-
-next release
-compare style to the rest of processing
-physical modeling ugens - piano, string
-resonant filter
-amplitude/envelope/rms follower
-wavetable/oscillator time playback according to fn
-analog distortion ugen
-“noisegate” ugen
-pitch shift ugen
-flanger/phasor/chorus ugens
-ex - what is visuwaveform
-sample dropping UGen? (not necessary if random impulse envelope is available)
-other math ugens
-impulse generator
-FFT analysis ugens
-drawn wavetables
-image to sound ugen
-convolver ugen
-move IIRFilter into ugens so UGenInput can be package-private?
-unpatching of normal UGens (not just output).
+* exponential envelopes and lines
+* look at Nicolas's style in Echo
+* send and receive UGens
+* compression
+* rename wavetable generators
+* reverb ugen
+* test pan ugen
+* eq ugen
+* crossfade ugen
+* get the sample playback UGen into a final form with added functionality???
+* ex - foldover
+* ex - ring modulator - how to construct
+* ex - freq modulator - how to construct
+* ex - drum machine - check examples w/ Minim distro
+* sample and hold UGen
+* add back Nicolas's random impulse wave generator
+* remove AudioOutput from unpatch if you can
+* ex - midi contol
+* does bus have problems w/ getLastValues()?
+* does the timing of when summer is patched in DefaultInstrument make a difference?
+* can the output parameter be removed from unpatch(output)?
+* compare style to the rest of processing
+* physical modeling ugens - piano, string
+* resonant filter
+* amplitude/envelope/rms follower
+* wavetable/oscillator time playback according to fn
+* analog distortion ugen
+* “noisegate” ugen
+* pitch shift ugen
+* flanger/phasor/chorus ugens
+* ex - what is visuwaveform
+* sample dropping UGen? (not necessary if random impulse envelope is available)
+* other math ugens
+* impulse generator
+* FFT analysis ugens
+* drawn wavetables
+* image to sound ugen
+* convolver ugen
+* move IIRFilter into ugens so UGenInput can be package-private?
+* unpatching of normal UGens (not just output)
