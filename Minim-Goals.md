@@ -1,4 +1,6 @@
-# goals before the next full release
+# Minim Goals
+
+## before the next full release
 
 * explore any clicks found from Trisonus conversions
 
