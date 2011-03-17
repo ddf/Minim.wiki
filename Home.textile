@@ -1,3 +1,3 @@
 Welcome to the Minim wiki!
 
-Minim is awesome except for these bugs.
+[[Goals]]
