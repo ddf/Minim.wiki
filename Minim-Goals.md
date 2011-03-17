@@ -7,30 +7,12 @@ I don't quite understand what the bug is here, maybe you can explain it to me ov
 gonna punt on this because is a hard problem and I don't want to rat hole. would rather crank out a bunch of examples.
 
 * need new documentation structure - start with outline and add to goals
- * * remember mult output instances by Gireg)
- * * reference digital audio (audacity?)
- * * reference OO programming (processing? java?)
- * * need "how to use this manual" which talks of simple cases before UGen
+  * remember mult output instances by Gireg)
+  * reference digital audio (audacity?)
+  * reference OO programming (processing? java?)
+  * need "how to use this manual" which talks of simple cases before UGen
 
 
-either
-ex - maxInstrTest
-ex - midiFreqTest
-ex - oscilEnvTest
-ex - reciprocalTest - see waveShaperExample
-ex - rework oscilMultipleInputs to show freq and amp mod? - not interesting anymore
-ex - oscilPhaseExample - how does this work? (weird numbers 0.00001f) - no problems here
-ex - defaultInstrumentExample
-ex - pan
-ex - constant uGen
-ex - pan
-ex - balance
-ex - video drives audio - noiseExample
-add phase (and phase reset) to oscil (ddf: also wrote an example)
-ex - multiple outputs just cleaned up multipleOutputsTest, which is not a very exciting one.
-ex - bitCrush ugen
-ex - advantages of multiple constructors handled in compositionExample instruments
-ex - waveshaping example (ddf: made an example for this, but don't understand how to think about the amount UGenInput for WaveShaper, so can't really explain that part in the example. looking at the code didn't help.)
 
 if there is time in this release, otherwise next release
 exponential envelopes and lines
