@@ -2,7 +2,7 @@
 
 ## before the next full release
 
-* explore any clicks found from Trisonus conversions
+* explore any clicks found from Tritonus conversions
 
 * bugfix: multipleOutputs on UGen always causes division of uGenerate calls, but not all patches lead to out!
 I don't quite understand what the bug is here, maybe you can explain it to me over skype.
