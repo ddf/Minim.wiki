@@ -25,12 +25,14 @@ The primary goal of Version 3.0.0 is to remove all references to JavaSound from 
 
 * creation of Minim-specific AudioFormat object
 * simplification of interfaces in ddf.minim.spi to minimize implementation requirements
+
 ** removing AudioRecordingStream and AudioRecording and moving stream position setting methods to AudioStream
 ** removing loop setting requirements altogether
 ** removing getAudioSample from MinimServiceProvider
 ** removing getAudioRecording from MinimServiceProvider
 ** renaming getAudioRecordingStream to getAudioStream and requiring only a filename
 ** removal of "buffered" argument for getSampleRecorder, we should support recording to memory at a higher level
+
 * removal of Effectable and Polyphonic interfaces and implementations
 * possible removal of AudioSignal and AudioEffect entirely, but could consider providing adapter classes so that people who have implemented these things already can easy hook into the UGen framework.
 * removal of references to JavaSound Control objects. preference would be to keep the get/set/shift methods of Controller and implement them with UGens under the hood.
