@@ -1,4 +1,4 @@
-## Guidelines ##
+# Guidelines #
 
 Moving forward let's plan to follow the [Semantic Versioning](http://semver.org/) guidelines. This means all future changes should be assessed based on whether they are a backward-compatible bug fix or refactor, backward-compatible feature addition, or incompatible public API change.
 
@@ -10,9 +10,9 @@ Feature additions should be handled similarly to refactoring. We don't want new 
 
 API changes will also be developed in a branch until complete, but one that will likely be pushed to Github so that it is available to everyone. We should try to keep these RARE because it's a potential pain for users to deal with and because we are not going to have the bandwidth to both move forward with a new major release and release bug fix versions of the previous major release for people who don't want to upgrade for whatever reason.
 
-## Roadmap ##
+# Roadmap #
 
-# Version 2.2.1 - 2.2.x #
+## Version 2.2.1 - 2.2.x ##
 Version 2.2.1 will likely go out in mid-January. There are just a couple additional bugs that can hopefully be resolved for additional bug fix releases, these will have Milestones set appropriately in the Issues list.
 
 Refactoring passes that we can consider for 2.2.x releases would be:
@@ -20,7 +20,7 @@ Refactoring passes that we can consider for 2.2.x releases would be:
 * change AudioSample so that it wraps a Sampler UGen, in anticipation of removing the requirement that implementations of MinimServiceProvider need to provide a concrete implementation of AudioSample
 * implement a shared AudioOut scheme in the Minim class so that multiple AudioPlayer objects don't result in multiple AudioOut objects
 
-# Version 3.0.0 - 3.0.x #
+## Version 3.0.0 - 3.0.x ##
 The primary goal of Version 3.0.0 is to remove all references to JavaSound from packages other than ddf.minim.javasound in order to prepare the way for implementing Android support. Secondarily it is to remove functionality that has already been marked as deprecated in order to present a cleaner interface to new users. Major tasks include:
 
 * creation of Minim-specific AudioFormat object
@@ -35,5 +35,5 @@ The primary goal of Version 3.0.0 is to remove all references to JavaSound from 
 * possible removal of AudioSignal and AudioEffect entirely, but could consider providing adapter classes so that people who have implemented these things already can easy hook into the UGen framework.
 * removal of references to JavaSound Control objects. preference would be to keep the get/set/shift methods of Controller and implement them with UGens under the hood.
 
-# Version 3.1.0 #
+## Version 3.1.0 ##
 This is where will see Android support. There is no target date for this as of yet.
