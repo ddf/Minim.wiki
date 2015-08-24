@@ -10,19 +10,19 @@
 
 - Export the repository and prune out the stuff that should not be included in the release. As of writing the release should contain:
 
-> changelog.txt
-> > documentation
-> > examples
->   > Advanced
->   > Analysis
->   > AudioPlayer
->   > Basics
->   > Synthesis
-> > library
-> library.properties
-> license.txt
-> README.md
-> > src
+    changelog.txt       
+    /documentation      
+    /examples       
+      //Advanced    
+      //Analysis  
+      //AudioPlayer  
+      //Basics  
+      //Synthesis  
+    /library  
+    library.properties  
+    license.txt  
+    README.md  
+    /src
 
 - Zip up the contents of the release into a file named minim-X.X.X.zip
 
