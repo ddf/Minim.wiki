@@ -32,11 +32,11 @@
 
 - Upload the javadoc folder to the web
 
-- Replace minim_for_processing.zip in the distro folder with a copy of the new zip
+- Replace minim_for_processing.zip in the distro folder with a copy of the new zip, but need to make sure the zip file creates a folder named 'minim' when it unpacks, otherwise it will not properly overwrite the older version in a user's libraries folder. To do this on Mac I had to take the unpacked release archive, rename the folder to 'minim' and the compress it to a new zip file. Simply duplicating and renaming the release zip file did not work.
 
 - Update the contents of minim_for_processing.txt in the distro folder to match library.properties
 
-- Verify that the Processing 3.0 library tool reports the new version and install it to make sure everything works as intended
+- Verify that the Processing 3.0 library tool reports the new version and install it to make sure everything works as intended (they have a script that runs every day that updates a txt file on their website, so will need to wait to see the update in the library tool)
 
 - Create a new Release on GitHub, the description should probably include the same paragraph from library.properties
 
