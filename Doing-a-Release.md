@@ -8,7 +8,7 @@
 
 - Generate documentation and javadoc folders
 
-- Export the repository and prune out the stuff that should not be included in the release. As of writing the release should contain:
+- Export the repository and prune out the stuff that should not be included in the release (could automate this using a bash script and git archive). As of writing the release should contain:
 
     changelog.txt       
     /documentation      
