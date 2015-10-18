@@ -4,7 +4,7 @@
 
 - Update library.properties (include info about what's in the update in the paragraph text)
 
-- Update the download links in the documentation index
+- Update the download links in the documentation index (package.html in src/ddf/minim)
 
 - Generate documentation and javadoc folders
 
