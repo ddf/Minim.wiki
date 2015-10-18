@@ -36,7 +36,7 @@
 
 - Update the contents of minim_for_processing.txt in the distro folder to match library.properties
 
-- Verify that the Processing 3.0 library tool reports the new version and install it to make sure everything works as intended (they have a script that runs every day that updates a txt file on their website, so will need to wait to see the update in the library tool)
+- Verify that the Processing 3.0 library tool reports the new version and install it to make sure everything works as intended (they have a script that runs every day that updates a txt file on their website, so will need to wait a day to see the update in the library tool)
 
 - Create a new Release on GitHub, the description should probably include the same paragraph from library.properties
 
