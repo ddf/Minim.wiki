@@ -6,7 +6,7 @@
 
 - Update the download links in the documentation index (package.html in src/ddf/minim)
 
-- Generate documentation and javadoc folders
+- Generate the documentation folder by running the 'doc' Ant task
 
 - Export the repository and prune out the stuff that should not be included in the release (could automate this using a bash script and git archive). As of writing the release should contain:
 
